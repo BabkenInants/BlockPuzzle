@@ -292,13 +292,25 @@ namespace Core
 
         public void ReceiveTheme(Theme theme) => SetTheme(theme);
 
-        public void ReceiveThemeOnGameStart(Theme theme) => SetTheme(theme);
+        public void ReceiveThemeOnGameStart(Theme theme) => SetThemeOnStart(theme);
 
         private void SetTheme(Theme theme)
         {
             _theme = theme;
             foreach (SpriteRenderer bg in spawnPointBackgrounds)
                 StartCoroutine(ThemeTools.SetSpriteRendererColor(bg, bg.color, theme.cellDefaultColor, settings.themeChangeDuration));
+            foreach (ParticleSystem ps in spawnPointParticles)
+            {
+                var main = ps.main;
+                main.startColor = theme.primaryTextColor;
+            }
+        }
+
+        private void SetThemeOnStart(Theme theme)
+        {
+            _theme = theme;
+            foreach (SpriteRenderer bg in spawnPointBackgrounds)
+                bg.color = theme.cellDefaultColor;
             foreach (ParticleSystem ps in spawnPointParticles)
             {
                 var main = ps.main;
