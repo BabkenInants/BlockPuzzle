@@ -29,7 +29,7 @@ BlockPuzzle is an 8×8 grid puzzle game where player drags and drops blocks to c
 
 ### Prerequisites
 
-- **Unity 6000.2.7f2** (download from [Unity Hub](https://unity.com/download))
+- **6000.6.8f1** (download from [Unity Hub](https://unity.com/download))
 
 ### Installation
 
@@ -40,7 +40,7 @@ BlockPuzzle is an 8×8 grid puzzle game where player drags and drops blocks to c
 
 2. Open Unity Hub and click **Add** → select the cloned folder
 
-3. Open the project with Unity 6000.2.7f2
+3. Open the project with Unity 6000.6.8f1
 
 4. Load the game scene: `Assets/Scenes/EndlessGame.unity`
 
