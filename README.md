@@ -3,7 +3,7 @@
 
 A Unity-based block puzzle game featuring an intelligent block suggestion system and modular architecture.
 
-![Unity Version](https://img.shields.io/badge/Unity-6000.2.7f2-blue)
+![Unity Version](https://img.shields.io/badge/Unity-6000.6.8f1-blue)
 ![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20Android%20%7C%20WebGL-blue)
 ### [Play In Browser](https://play.unity.com/en/games/9b21f18f-8b7a-431d-b6ec-c0ef39316ec2/blockpuzzlewebglbuild)
 
